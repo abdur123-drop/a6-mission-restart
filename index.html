@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce</title>
+    <link rel="stylesheet" href="./style/style.css">
+    <!-- DaisyUI and Tailwind -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Font Rethik Sans -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rethink+Sans:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
+<!-- Css Link -->
+ <style>
+    .rethink-sans{
+  font-family: "Rethink Sans", sans-serif;
+  font-optical-sizing: auto;
+}
+.active{
+  background-color: blue;
+  color: white;
+  border-radius: 14px;
+}
+ </style>
+ <!-- font awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body class="rethink-sans bg-blue-50">
+
+    <!-- Header -->
+    <header id="navbar" class=" bg-base-100 shadow-sm fixed top-0 w-full z-[1] bg-white 
+transition-transform duration-300 ease-in-out">
+        <div class="navbar max-w-47/50 md:max-w-11/12 lg:max-w-8/12 mx-auto">
+  <div class="navbar-start">
+    <a class="text-blue-600 font-semibold text-3xl">SwiftCart</a>
+  </div>
+  <div class="navbar-center hidden md:flex lg:flex md:justify-center md:items-center">
+    <ul class="menu menu-horizontal flex gap-0 md:gap-3 lg:gap-6 px-1">
+      <li class="cursor-pointer font-medium text-base select-btn px-4 py-2 active">Home</li>
+      <li class="cursor-pointer font-medium text-base select-btn px-4 py-2">Products</li>
+      <li class="cursor-pointer font-medium text-base select-btn px-4 py-2">About</li>
+      <li class="cursor-pointer font-medium text-base select-btn px-4 py-2">Contact</li>
+    </ul>
+  </div>
+  <div class="navbar-end">
+    <div class="dropdown dropdown-end">
+      <div tabindex="0" role="button" class="btn btn-ghost btn-circle">
+        <div class="indicator">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" /> </svg>
+          <span id="increase" class="badge badge-sm indicator-item">0</span>
+        </div>
+      </div>
+      <div
+        tabindex="0"
+        class="card card-compact dropdown-content bg-base-100 z-1 mt-3 w-52 shadow">
+        <div class="card-body">
+          <span class="text-lg font-bold"><span id="in-increase">0</span> Items</span>
+          <span class="text-info">Subtotal: $<span id="priceCart">0</span></span>
+          <div class="card-actions">
+            <button class="btn btn-primary btn-block">View cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="dropdown">
+      <div tabindex="0" role="button" class="btn btn-ghost md:hidden lg:hidden">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+      </div>
+      <ul
+        tabindex="-1"
+        class="menu menu-sm dropdown-content gap-4 bg-base-100 rounded-box z-1 mt-4 -ml-37 w-52 p-2 shadow">
+        <li class="cursor-pointer font-medium text-base select-btn px-4 py-2 active">Home</li>
+      <li class="cursor-pointer font-medium text-base select-btn px-4 py-2">Products</li>
+      <li class="cursor-pointer font-medium text-base select-btn px-4 py-2">About</li>
+      <li class="cursor-pointer font-medium text-base select-btn px-4 py-2">Contact</li>
+      </ul>
+    </div>
+  </div>
+</div>
+    </header>
+<!-- nav home -->
+    <div id="nav-home" class="">
+      <!-- Hero Section -->
+      <div class="bg-[url('../Assets/banner-image.png')] bg-cover bg-center min-h-120 relative">
+        <div class="absolute inset-0 bg-gradient-to-r from-black/90  to-blue-950/50">
+            <div class="max-w-47/50 md:max-w-11/12 lg:max-w-8/12 mx-auto ">
+                <div class="h-120 flex flex-col  justify-center gap-3">
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-white">Best Collection For You</h1>
+                <p class="text-xl text-gray-300 pr-0 md:pr-20 lg:pr-70">Discover The Latest Trands in Fashion, Electronics and More. Shop with Confidence and Style at SwiftCart.</p>
+                <button class="btn btn-primary btn bg-linear-to-r from-cyan-600 to-blue-700 text-white hover:scale-105 transition-all duration-300 w-4/11 md:w-3/11">Shop Now</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main -->
+    <main ">
+        <!-- why choose Us -->
+        <section class="max-w-47/50 md:max-w-11/12 lg:max-w-8/12 mx-auto mt-20 ">
+        <div>
+            <h2 class="text-4xl font-bold text-center">Why Choose Us</h2>
+            <p class="text-center text-gray-500 font-normal">We Provide the best shopping experience with top-notch services.</p>
+            <div class="grid grid-cols-2 md:grid-cols-4 mt-14 gap-6 fade-in">
+                <div class="p-3 flex flex-col gap-2 bg-white rounded-xl relative pt-14 pb-6 px-6">
+                    <div class="absolute w-fit px-2 py-1 border-2 border-white shadow-md rounded-lg bg-blue-100 -top-5 ">
+                        <i class="fa-regular fa-truck text-blue-600 animate-bounce"></i>
+                    </div>
+                    <h5 class="font-bold">Fast Delivery</h5>
+                    <p class="text-sm text-gray-600">Get your orders delivered to your doorstep quickly and efficiently.</p>
+                </div>
+                <div class="p-3 flex flex-col gap-2 bg-white rounded-xl relative pt-14 pb-6 px-6">
+                    <div class="absolute w-fit px-2 py-1 border-2 border-white shadow-md rounded-lg bg-blue-100 -top-5">
+                        <i class="fa-regular fa-headphones text-blue-600 animate-bounce"></i>
+                    </div>
+                    <h5 class="font-bold">24/7 Support</h5>
+                    <p class="text-sm text-gray-600">Our support team is available around the clock to assist you.</p>
+                </div>
+                <div class="p-3 flex flex-col gap-2 bg-white rounded-xl relative pt-14 pb-6 px-6">
+                    <div class="absolute w-fit px-2 py-1 border-2 border-white shadow-md rounded-lg bg-blue-100 -top-5">
+                        <i class="fa-regular fa-circle-check text-blue-600 animate-bounce"></i>
+                    </div>
+                    <h5 class="font-bold">Secure Payment</h5>
+                    <p class="text-sm text-gray-600">Experience safe and secure transactions with our encrypted payment systems.</p>
+                </div>
+                <div class="p-3 flex flex-col gap-2 bg-white rounded-xl relative pt-14 pb-6 px-6">
+                    <div class="absolute w-fit px-2 py-1 border-2 border-white shadow-md rounded-lg bg-blue-100 -top-5">
+                        <i class="fa-solid fa-arrows-rotate text-blue-600 animate-bounce"></i>
+                    </div>
+                    <h5 class="font-bold">Easy Returns</h5>
+                    <p class="text-sm text-gray-600">Not satisfied? Return your products easily within 30 days.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- trending now -->
+     <section class="max-w-47/50 md:max-w-11/12 lg:max-w-8/12 mx-auto mt-30 mb-20">
+        <div>
+            <h2 class="text-4xl font-bold mb-10">Trending Now</h2>
+            <div id="main-product" class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            </div>
+            <div id="spninner" class="flex flex-col justify-center items-center col-span-3 mt-10 hidden">
+                <span class="loading loading-spinner text-primary "></span>
+            </div>
+        </div>
+     </section>
+    </main>
+  </div>
+
+  <!-- nav products -->
+  <div id="nav-products" class="max-w-47/50 md:max-w-11/12 lg:max-w-8/12 mx-auto hidden">
+    <h2 class="text-4xl font-bold text-center mt-10">Our Products</h2>
+    <div id="categories" class="flex justify-center items-center flex-wrap gap-2 md:gap-4 mt-4">
+      <button id="allItems" class="btn rounded-2xl active">All</button>
+    </div>
+    <div id="category-item" class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-4 mt-10">
+
+    </div>
+    <div id="spninnerPro" class="flex flex-col justify-center items-center col-span-3 my-10 hidden">
+                <span class="loading loading-spinner text-primary "></span>
+            </div>
+  </div>
+
+<!-- toaster -->
+ <div id="toaster" class="hidden">
+  <div class="toast toast-top toast-end z-10">
+  <div class="alert alert-info">
+    <span>Sucessfully Added 1 Item</span>
+  </div>
+  </div>
+ </div>
+  <!-- modal -->
+   <dialog id="modalDetails" class="modal">
+  <div id="modal-box" class="modal-box">
+    
+  </div>
+  <form method="dialog" class="modal-backdrop">
+    <button>close</button>
+  </form>
+</dialog>
+  <!-- Footer -->
+  <div id="nav-products" class="bg-[#152238] mt-10">
+      <div class="py-10 max-w-47/50 md:max-w-11/12 lg:max-w-8/12 mx-auto">
+          <footer class="footer lg:gap-10 sm:footer-horizontal text-base-content  text-white">
+<nav>
+  <h5 class="text-2xl text-blue-600 font-semibold">SwiftCart</h5>
+  <p>Your one-stop shop for all your fashion and lifestyle needs. Quality products, fast delivery, and excellent support.</p>
+  
+</nav>
+<nav>
+  <h6 class="footer-title">Company</h6>
+  <a class="link link-hover">Quick Links</a>
+  <a class="link link-hover">Home</a>
+  <a class="link link-hover">Products</a>
+  <a class="link link-hover">About</a>
+  <a class="link link-hover">Contact</a>
+</nav>
+<nav>
+  <h6 class="footer-title">Services</h6>
+  <a class="link link-hover">Support</a>
+  <a class="link link-hover">FAQ</a>
+  <a class="link link-hover">Shipping</a>
+  <a class="link link-hover">Returns</a>
+  <a class="link link-hover">Privacy Policy</a>
+</nav>
+<form>
+  <h6 class="footer-title">Subscribe To Our Newsletter</h6>
+  <fieldset class="w-full">
+    <label class="text-gray-400">The Latest News, Articles, Resources, Sent to your inbox Weekly.</label>
+    <div class="join mt-2">
+      <input
+        type="text"
+        placeholder="Enter Your Email"
+        class="input input-bordered join-item text-black" />
+      <button class="btn btn-primary join-item">Subscribe</button>
+    </div>
+  </fieldset>
+</form>
+</footer>
+<hr class="my-10 text-gray-700 ">
+<div>
+  <footer class="footer sm:footer-horizontal  text-neutral-content items-center p-4">
+<aside class="grid-flow-col items-center">
+  <p>Copyright © <span id="year-footer"></span> - All right reserved</p>
+</aside>
+<nav class="grid-flow-col gap-4 md:place-self-center md:justify-self-end">
+  <a>
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="24"
+      height="24"
+      viewBox="0 0 24 24"
+      class="fill-current">
+      <path
+        d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"></path>
+    </svg>
+  </a>
+  <a>
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="24"
+      height="24"
+      viewBox="0 0 24 24"
+      class="fill-current">
+      <path
+        d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"></path>
+    </svg>
+  </a>
+  <a>
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="24"
+      height="24"
+      viewBox="0 0 24 24"
+      class="fill-current">
+      <path
+        d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"></path>
+    </svg>
+  </a>
+</nav>
+</footer>
+</div>
+      </div>
+  </div>
+<script src="./js/main.js"></script>
+</body>
+</html>
